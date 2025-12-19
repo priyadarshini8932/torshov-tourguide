@@ -1,0 +1,138 @@
+body {
+    margin: 0;
+    text-align: center;
+    color: #1D3557;
+}
+
+img {
+    width: 100px;
+}
+
+/* ---------- HERO SECTION ---------- */
+.hero-section {
+    background-image: url(images/torshov.jpeg);
+    background-size: cover;
+    height: 65vh;
+    width: 100%;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    margin-bottom: 0px;
+}
+
+.main-title-hero-section {
+    background-color: #457B9D;
+    color: white;
+
+    margin-top: 5opx;
+    padding-top: 0px;
+    padding-right: 15px;
+    padding-left: 15px;
+
+    border-radius: 4px;
+    width: 350px;
+}
+
+.sec-title-hero-section {
+    background-color: #1D3557;
+    color: white;
+
+    margin-left: 80px;
+    margin-right: 80px;
+    margin-top: 20px;
+
+    padding: 2px;
+    border-radius: 4px;
+    width: 700px;
+}
+
+/* ---------- ACTIVITIES SECTION ---------- */
+.main {
+    margin-top: 0px;
+    color: #1D3557;
+    background-color: #f1f8ed;
+    padding-top:10px;
+    padding-bottom:10px;
+}
+
+/* ---------- GUIDE SECTION ---------- */
+.guide {
+    margin: 50px auto;
+    display: flex;
+
+    width: 600px;
+    height: 450px;
+
+    background-color: #a8dadc;
+    align-items: center;
+
+    border-bottom: 20px solid #1D3557;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+
+    padding: 6px 12px;
+}
+
+.guide-content {
+    width: 500px;
+    padding-left: 20px;
+    padding-right: 20px;
+   
+}
+.guide-content p{
+     font-style: italic;
+}
+
+.per-img {
+    height: 400px;
+    width: 280px;
+    border-radius: 4px;
+    padding-left: 10px;
+}
+
+
+
+/* ---------- ACTIVITIES ---------- */
+.activities {
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+}
+
+.main-x {
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+#park{
+    width:340px;
+}
+.main-x div {
+    width: 300px;
+   
+}
+.main-x div p{
+    font-size:30px;
+}
+.main-x div h3{
+    font-size:30px;
+}
+
+/* ---------- HEADINGS ---------- */
+h3 {
+    font-size: 25px;
+    padding: 10px;
+}
+
+h1 {
+    font-size: 50px;
+}
+h2{
+    font-size: 35px;
+}
+p{
+    font-size: 28px;
+}
